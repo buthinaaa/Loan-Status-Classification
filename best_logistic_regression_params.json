@@ -1,0 +1,6 @@
+{
+    "solver": "saga",
+    "penalty": "l2",
+    "max_iter": 500,
+    "C": 10
+}
